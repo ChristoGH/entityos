@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Environment
+.env
+.env.local
+.env.production
+*.env
+
+# Firebase
+firebase-service-account.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tauri
+apps/web/src-tauri/target/
+
+# Capacitor native projects (regenerated)
+apps/web/ios/
+apps/web/android/
+
+# Current PRD (deployment-specific)
+docs/onboarding/current-prd.md
+docs/onboarding/deployment-summary.md
+docs/onboarding/deployment-readiness.md
+docs/onboarding/branding-applied.md

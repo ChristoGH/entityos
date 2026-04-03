@@ -1,0 +1,137 @@
+{
+  "users": [
+    {
+      "uid": "demo-admin-001",
+      "email": "admin@demo-club.org",
+      "displayName": "Sarah Mitchell",
+      "roles": ["superUser"],
+      "teamIds": ["committee", "coaching"],
+      "status": "active"
+    },
+    {
+      "uid": "demo-manager-001",
+      "email": "john@demo-club.org",
+      "displayName": "John Pretorius",
+      "roles": ["manager"],
+      "teamIds": ["first-team"],
+      "status": "active"
+    },
+    {
+      "uid": "demo-manager-002",
+      "email": "lerato@demo-club.org",
+      "displayName": "Lerato Ndaba",
+      "roles": ["manager"],
+      "teamIds": ["junior-academy"],
+      "status": "active"
+    },
+    {
+      "uid": "demo-maintainer-001",
+      "email": "pieter@demo-club.org",
+      "displayName": "Pieter van der Merwe",
+      "roles": ["maintainer"],
+      "teamIds": ["committee", "first-team", "junior-academy"],
+      "status": "active"
+    },
+    {
+      "uid": "demo-member-001",
+      "email": "thandi@demo-club.org",
+      "displayName": "Thandi Mokoena",
+      "roles": ["member"],
+      "teamIds": ["first-team"],
+      "status": "active"
+    },
+    {
+      "uid": "demo-member-002",
+      "email": "david@demo-club.org",
+      "displayName": "David October",
+      "roles": ["member"],
+      "teamIds": ["junior-academy"],
+      "status": "active"
+    }
+  ],
+  "teams": [
+    {
+      "id": "committee",
+      "name": "Executive Committee",
+      "description": "Club governance and strategic decisions",
+      "managerIds": ["demo-admin-001"],
+      "visibility": "private"
+    },
+    {
+      "id": "first-team",
+      "name": "First Team",
+      "description": "Senior squad players and coaching staff",
+      "managerIds": ["demo-manager-001"],
+      "visibility": "members"
+    },
+    {
+      "id": "junior-academy",
+      "name": "Junior Academy",
+      "description": "Youth development programme ages 8-18",
+      "managerIds": ["demo-manager-002"],
+      "visibility": "members"
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc-constitution",
+      "title": "Club Constitution 2026",
+      "filename": "club-constitution-2026.pdf",
+      "teamId": null,
+      "classification": "constitution",
+      "tags": ["governance", "legal", "foundational"],
+      "visibilityScope": ["member", "manager", "maintainer", "superUser"],
+      "status": "classified",
+      "version": 3,
+      "requiresAcknowledgementFromRoles": ["member", "manager"]
+    },
+    {
+      "id": "doc-safety-policy",
+      "title": "Safety and Injury Protocol",
+      "filename": "safety-protocol-v2.pdf",
+      "teamId": null,
+      "classification": "policy",
+      "tags": ["safety", "medical", "protocol"],
+      "visibilityScope": ["member", "manager", "maintainer", "superUser"],
+      "status": "classified",
+      "version": 2,
+      "requiresAcknowledgementFromRoles": ["member", "manager", "maintainer"]
+    },
+    {
+      "id": "doc-fees-2026",
+      "title": "Membership Fees 2026 Season",
+      "filename": "membership-fees-2026.pdf",
+      "teamId": null,
+      "classification": "notice",
+      "tags": ["financial", "membership", "fees"],
+      "visibilityScope": ["member", "manager", "maintainer", "superUser"],
+      "status": "classified",
+      "version": 1,
+      "requiresAcknowledgementFromRoles": ["member"]
+    },
+    {
+      "id": "doc-first-team-roster",
+      "title": "First Team Roster — April 2026",
+      "filename": "first-team-roster-apr-2026.xlsx",
+      "teamId": "first-team",
+      "classification": "roster",
+      "tags": ["roster", "players", "selection"],
+      "visibilityScope": ["manager", "maintainer", "superUser"],
+      "status": "classified",
+      "version": 1,
+      "requiresAcknowledgementFromRoles": []
+    },
+    {
+      "id": "doc-agm-minutes",
+      "title": "AGM Minutes — March 2026",
+      "filename": "agm-minutes-march-2026.pdf",
+      "teamId": "committee",
+      "classification": "minutes",
+      "tags": ["meeting", "agm", "governance", "decisions"],
+      "visibilityScope": ["manager", "maintainer", "superUser"],
+      "status": "classified",
+      "version": 1,
+      "requiresAcknowledgementFromRoles": ["manager"]
+    }
+  ]
+}

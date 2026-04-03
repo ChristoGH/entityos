@@ -1,0 +1,20 @@
+{
+  "productName": "EntityOS",
+  "shortName": "EntityOS",
+  "logoPath": "/assets/placeholders/logo.svg",
+  "faviconPath": "/assets/placeholders/favicon.png",
+  "primaryTagline": "The operating system for your organisation",
+  "secondaryTagline": "People, documents, decisions, and communications — governed and intelligent",
+  "primaryColor": "#1B2A4A",
+  "secondaryColor": "#E8913A",
+  "accentColor": "#2D9CDB",
+  "neutralColor": "#F5F5F0",
+  "supportEmail": "support@example.com",
+  "contactPhone": "+00 000 000 0000",
+  "websiteUrl": "https://example.org",
+  "address": "Insert address here",
+  "legalEntityName": "Organisation Name",
+  "privacyPolicyUrl": "/privacy",
+  "termsUrl": "/terms",
+  "copyrightYear": "2026"
+}

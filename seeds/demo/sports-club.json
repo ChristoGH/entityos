@@ -1,0 +1,133 @@
+{
+  "description": "Demo seed data for a sports club deployment",
+  "organisationType": "sportsClub",
+  "users": [
+    {
+      "uid": "demo-super-001",
+      "email": "chairman@democlub.org",
+      "displayName": "James van der Merwe",
+      "roles": ["superUser"],
+      "teamIds": ["team-senior", "team-junior", "team-committee"],
+      "status": "active"
+    },
+    {
+      "uid": "demo-manager-001",
+      "email": "coach.senior@democlub.org",
+      "displayName": "Sarah Nkosi",
+      "roles": ["manager"],
+      "teamIds": ["team-senior"],
+      "status": "active"
+    },
+    {
+      "uid": "demo-manager-002",
+      "email": "coach.junior@democlub.org",
+      "displayName": "Pieter du Plessis",
+      "roles": ["manager"],
+      "teamIds": ["team-junior"],
+      "status": "active"
+    },
+    {
+      "uid": "demo-maintainer-001",
+      "email": "secretary@democlub.org",
+      "displayName": "Lerato Molefe",
+      "roles": ["maintainer"],
+      "teamIds": ["team-senior", "team-junior", "team-committee"],
+      "status": "active"
+    },
+    {
+      "uid": "demo-member-001",
+      "email": "player1@democlub.org",
+      "displayName": "Thabo Sithole",
+      "roles": ["member"],
+      "teamIds": ["team-senior"],
+      "status": "active"
+    },
+    {
+      "uid": "demo-member-002",
+      "email": "player2@democlub.org",
+      "displayName": "Anele Botha",
+      "roles": ["member"],
+      "teamIds": ["team-junior"],
+      "status": "active"
+    }
+  ],
+  "teams": [
+    {
+      "id": "team-senior",
+      "name": "Senior First Team",
+      "description": "First team squad and support staff",
+      "managerIds": ["demo-manager-001"]
+    },
+    {
+      "id": "team-junior",
+      "name": "Junior Development",
+      "description": "U18 and U21 development squads",
+      "managerIds": ["demo-manager-002"]
+    },
+    {
+      "id": "team-committee",
+      "name": "Executive Committee",
+      "description": "Club governance and administration",
+      "managerIds": ["demo-super-001"]
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc-constitution",
+      "title": "Club Constitution 2026",
+      "filename": "club-constitution-2026.pdf",
+      "classification": "constitution",
+      "tags": ["governance", "founding", "rules"],
+      "visibilityScope": ["member", "manager", "maintainer", "superUser"],
+      "requiresAcknowledgementFromRoles": ["member", "manager"],
+      "teamId": null
+    },
+    {
+      "id": "doc-code-of-conduct",
+      "title": "Code of Conduct",
+      "filename": "code-of-conduct.pdf",
+      "classification": "policy",
+      "tags": ["behaviour", "discipline", "ethics"],
+      "visibilityScope": ["member", "manager", "maintainer", "superUser"],
+      "requiresAcknowledgementFromRoles": ["member", "manager", "maintainer"],
+      "teamId": null
+    },
+    {
+      "id": "doc-agm-minutes",
+      "title": "AGM Minutes — March 2026",
+      "filename": "agm-minutes-march-2026.pdf",
+      "classification": "minutes",
+      "tags": ["agm", "decisions", "governance"],
+      "visibilityScope": ["manager", "maintainer", "superUser"],
+      "teamId": "team-committee"
+    },
+    {
+      "id": "doc-season-fixtures",
+      "title": "Season Fixtures 2026",
+      "filename": "season-fixtures-2026.pdf",
+      "classification": "schedule",
+      "tags": ["fixtures", "matches", "season"],
+      "visibilityScope": ["member", "manager", "maintainer", "superUser"],
+      "teamId": null
+    },
+    {
+      "id": "doc-safety-policy",
+      "title": "Player Safety and Medical Policy",
+      "filename": "safety-medical-policy.pdf",
+      "classification": "policy",
+      "tags": ["safety", "medical", "injury", "concussion"],
+      "visibilityScope": ["member", "manager", "maintainer", "superUser"],
+      "requiresAcknowledgementFromRoles": ["manager"],
+      "teamId": null
+    },
+    {
+      "id": "doc-financials",
+      "title": "Q1 2026 Financial Report",
+      "filename": "q1-2026-financials.xlsx",
+      "classification": "financial_report",
+      "tags": ["finance", "budget", "quarterly"],
+      "visibilityScope": ["superUser"],
+      "teamId": "team-committee"
+    }
+  ]
+}

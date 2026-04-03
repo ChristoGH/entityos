@@ -1,0 +1,26 @@
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+python-multipart>=0.0.6
+httpx>=0.26.0
+
+# Firebase
+firebase-admin>=6.3.0
+
+# Google Cloud
+google-cloud-storage>=2.14.0
+google-cloud-firestore>=2.14.0
+
+# AI
+anthropic>=0.40.0
+
+# Qdrant (Phase 2)
+qdrant-client>=1.7.0
+
+# Embeddings (Phase 2)
+openai>=1.10.0
+
+# Utilities
+python-jose[cryptography]>=3.3.0
+python-dotenv>=1.0.0

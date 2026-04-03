@@ -1,0 +1,81 @@
+{
+  "documents": {
+    "status": "active",
+    "label": "Document Library",
+    "description": "Upload, classify, and manage your organisation's documents"
+  },
+  "autoClassification": {
+    "status": "active",
+    "label": "Smart Classification",
+    "description": "Documents are automatically categorised and briefed on upload"
+  },
+  "dashboard": {
+    "status": "active",
+    "label": "Dashboard",
+    "description": "See what's new, what needs attention, and your organisation at a glance"
+  },
+  "teams": {
+    "status": "active",
+    "label": "Teams & Groups",
+    "description": "Organise members into teams with clear boundaries and leadership"
+  },
+  "semanticSearch": {
+    "status": "teased",
+    "label": "Ask Your Documents",
+    "description": "Search across all your organisation's knowledge using natural language. Find answers instantly without opening a single file.",
+    "teaseImage": "/tease/previews/semantic-search.svg",
+    "expectedPhase": 2
+  },
+  "chatAssistant": {
+    "status": "teased",
+    "label": "AI Assistant",
+    "description": "Get role-aware answers grounded in your policies and documents. Different guidance for members, managers, and leadership.",
+    "teaseImage": "/tease/previews/chat-assistant.svg",
+    "expectedPhase": 2
+  },
+  "distribution": {
+    "status": "teased",
+    "label": "Publish & Track",
+    "description": "Distribute documents to the right people and track who has read and acknowledged them.",
+    "teaseImage": "/tease/previews/distribution.svg",
+    "expectedPhase": 3
+  },
+  "messaging": {
+    "status": "teased",
+    "label": "Targeted Communications",
+    "description": "Send messages to specific roles, teams, or groups. No more mass emails that nobody reads.",
+    "teaseImage": "/tease/previews/messaging.svg",
+    "expectedPhase": 3
+  },
+  "acknowledgements": {
+    "status": "teased",
+    "label": "Acknowledgement Tracking",
+    "description": "Know who has read and accepted policies, with evidence for governance and compliance.",
+    "teaseImage": "/tease/previews/acknowledgements.svg",
+    "expectedPhase": 3
+  },
+  "meetingIntelligence": {
+    "status": "coming_soon",
+    "label": "Meeting Intelligence",
+    "description": "Record decisions, link to policies, generate action items, and preserve institutional knowledge from every meeting.",
+    "expectedPhase": 4
+  },
+  "organisationalMemory": {
+    "status": "coming_soon",
+    "label": "Organisational Memory",
+    "description": "Never lose institutional knowledge again. The platform remembers decisions, reasons, and context across leadership changes.",
+    "expectedPhase": 4
+  },
+  "policyTracker": {
+    "status": "coming_soon",
+    "label": "Policy Change Tracker",
+    "description": "Automatically detect what changed between document versions and who is affected.",
+    "expectedPhase": 4
+  },
+  "analytics": {
+    "status": "coming_soon",
+    "label": "Insights & Analytics",
+    "description": "Understand what your organisation searches for, what gets ignored, and where confusion occurs.",
+    "expectedPhase": 4
+  }
+}

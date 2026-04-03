@@ -1,0 +1,143 @@
+{
+  "organisation": {
+    "name": "Riverside Rugby Club",
+    "type": "sportsClub",
+    "shortName": "Riverside RFC"
+  },
+  "users": [
+    {
+      "uid": "user-001",
+      "email": "chairman@riverside.example.com",
+      "displayName": "James van der Merwe",
+      "roles": ["superUser"],
+      "teamIds": ["first-xv", "u19", "committee"],
+      "status": "active"
+    },
+    {
+      "uid": "user-002",
+      "email": "coach@riverside.example.com",
+      "displayName": "Pieter du Plessis",
+      "roles": ["manager"],
+      "teamIds": ["first-xv"],
+      "status": "active"
+    },
+    {
+      "uid": "user-003",
+      "email": "u19coach@riverside.example.com",
+      "displayName": "Sarah Nkosi",
+      "roles": ["manager"],
+      "teamIds": ["u19"],
+      "status": "active"
+    },
+    {
+      "uid": "user-004",
+      "email": "teammanager@riverside.example.com",
+      "displayName": "Linda Botha",
+      "roles": ["maintainer"],
+      "teamIds": ["first-xv", "u19"],
+      "status": "active"
+    },
+    {
+      "uid": "user-005",
+      "email": "player1@riverside.example.com",
+      "displayName": "Thabo Molefe",
+      "roles": ["member"],
+      "teamIds": ["first-xv"],
+      "status": "active"
+    },
+    {
+      "uid": "user-006",
+      "email": "player2@riverside.example.com",
+      "displayName": "Dylan Pretorius",
+      "roles": ["member"],
+      "teamIds": ["u19"],
+      "status": "active"
+    }
+  ],
+  "teams": [
+    {
+      "id": "first-xv",
+      "name": "First XV",
+      "description": "Senior first team squad",
+      "managerIds": ["user-002"],
+      "visibility": "private"
+    },
+    {
+      "id": "u19",
+      "name": "Under 19",
+      "description": "Junior development squad",
+      "managerIds": ["user-003"],
+      "visibility": "private"
+    },
+    {
+      "id": "committee",
+      "name": "Executive Committee",
+      "description": "Club governance and administration",
+      "managerIds": ["user-001"],
+      "visibility": "restricted"
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc-001",
+      "title": "Club Constitution 2026",
+      "filename": "riverside_constitution_2026.pdf",
+      "classification": "constitution",
+      "tags": ["governance", "founding", "rules"],
+      "visibilityScope": ["member", "manager", "maintainer", "superUser"],
+      "status": "published",
+      "version": 3,
+      "requiresAcknowledgementFromRoles": ["member", "manager"],
+      "teamId": null
+    },
+    {
+      "id": "doc-002",
+      "title": "Membership Fee Policy 2026",
+      "filename": "membership_fees_2026.pdf",
+      "classification": "policy",
+      "tags": ["fees", "membership", "finance"],
+      "visibilityScope": ["member", "manager", "maintainer", "superUser"],
+      "status": "published",
+      "version": 1,
+      "requiresAcknowledgementFromRoles": ["member"],
+      "teamId": null
+    },
+    {
+      "id": "doc-003",
+      "title": "First XV Training Schedule — April 2026",
+      "filename": "first_xv_training_apr2026.pdf",
+      "classification": "schedule",
+      "tags": ["training", "schedule", "first-xv"],
+      "visibilityScope": ["member", "manager", "maintainer"],
+      "status": "published",
+      "version": 1,
+      "requiresAcknowledgementFromRoles": [],
+      "teamId": "first-xv"
+    },
+    {
+      "id": "doc-004",
+      "title": "Committee Meeting Minutes — March 2026",
+      "filename": "committee_minutes_mar2026.pdf",
+      "classification": "minutes",
+      "tags": ["committee", "governance", "minutes"],
+      "visibilityScope": ["manager", "maintainer", "superUser"],
+      "status": "published",
+      "version": 1,
+      "requiresAcknowledgementFromRoles": [],
+      "teamId": "committee"
+    },
+    {
+      "id": "doc-005",
+      "title": "Player Code of Conduct",
+      "filename": "code_of_conduct.pdf",
+      "classification": "policy",
+      "tags": ["conduct", "discipline", "players"],
+      "visibilityScope": ["member", "manager", "maintainer", "superUser"],
+      "status": "published",
+      "version": 2,
+      "supersedesDocumentId": null,
+      "requiresAcknowledgementFromRoles": ["member"],
+      "teamId": null
+    }
+  ]
+}

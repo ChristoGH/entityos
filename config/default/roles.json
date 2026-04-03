@@ -1,0 +1,45 @@
+{
+  "roles": {
+    "member": {
+      "label": "Member",
+      "description": "Read documents, search content, receive communications",
+      "level": 1
+    },
+    "manager": {
+      "label": "Manager",
+      "description": "Publish documents, send messages, manage groups",
+      "level": 2
+    },
+    "maintainer": {
+      "label": "Maintainer",
+      "description": "Manage libraries, adjust metadata, moderate team content",
+      "level": 3
+    },
+    "superUser": {
+      "label": "Super User",
+      "description": "Full admin access, role assignment, policy controls, audit",
+      "level": 4
+    }
+  },
+  "roleAliases": {
+    "_comment": "Override labels for specific organisation types",
+    "church": {
+      "member": "Member",
+      "manager": "Elder / Deacon",
+      "maintainer": "Ministry Leader",
+      "superUser": "Administrator"
+    },
+    "school": {
+      "member": "Parent / Learner",
+      "manager": "HOD / Teacher",
+      "maintainer": "Department Head",
+      "superUser": "Principal / Admin"
+    },
+    "sportsClub": {
+      "member": "Player / Member",
+      "manager": "Coach / Committee",
+      "maintainer": "Team Manager",
+      "superUser": "Chairman / Admin"
+    }
+  }
+}
